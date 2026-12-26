@@ -2,6 +2,8 @@
  <PropertyGroup>
    <Deterministic>true</Deterministic>
    <Version>4.20.70</Version>
+   <!-- Local builds count on from the last release tag. CI gets its version from vnr, and a Version that is raised here starts a line, such as 4.20.72. -->
+   <SppReleaseTagFormat>v.{Version}</SppReleaseTagFormat>
    <OutputPath>bin/$(Configuration)</OutputPath>
    <SppVersioningMode>AutomaticLatestRevision</SppVersioningMode>
    <Company>Sundews</Company>
